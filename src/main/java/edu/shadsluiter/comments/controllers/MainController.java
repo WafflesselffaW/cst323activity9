@@ -18,7 +18,7 @@ public class MainController {
     @GetMapping("/")
     public String index(Model model, @RequestParam(required = false) String author) {
         if (author != null && !author.isEmpty()) {
-            model.addAttribute("comments", commentsDAO.searchForComments(author));
+            model.addAttribute("comments", commentsDAO.searchForAuthors(author));
         } else {
             model.addAttribute("comments", commentsDAO.getComments());
         }

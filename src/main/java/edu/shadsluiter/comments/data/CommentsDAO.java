@@ -83,6 +83,15 @@ public class CommentsDAO {
         }
         return results;
     }
+    public List<AppComment> searchForAuthors(String searchTerm) {
+        List<AppComment> results = new ArrayList<>();
+        for (AppComment comment : comments) {
+            if (comment.getAuthor().toLowerCase().contains(searchTerm.toLowerCase())) {
+                results.add(comment);
+            }
+        }
+        return results;
+    }
 
     
 }
