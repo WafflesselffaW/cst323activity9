@@ -7,8 +7,7 @@ on:
       - main
   push:
     branches:
-      - main  
-  workflow_dispatch:
+      - main
 permissions:
   contents: read
   packages: write
@@ -47,7 +46,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/${{ github.repository }}
+          images: ghcr.io/wafflesselffaw/cst323activity9
 
       - name: Build and push Docker image
         if: github.event_name == 'push'
