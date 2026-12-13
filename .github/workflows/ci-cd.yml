@@ -1,0 +1,1 @@
+ if: github.event_name == 'push' && env.RENDER_DEPLOY_HOOK_URL != ''
