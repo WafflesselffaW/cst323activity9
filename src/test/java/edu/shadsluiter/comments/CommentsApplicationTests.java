@@ -11,9 +11,5 @@ class CommentsApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-	@Test
-	void intentionalCiFailure() {
-		assertTrue(false, "Intentional CST-323 CI failure");
-	}
 
 }
