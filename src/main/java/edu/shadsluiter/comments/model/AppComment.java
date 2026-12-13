@@ -7,11 +7,13 @@ public class AppComment {
     private int id;
     private String author;
     private String content; 
+    private LocalDateTime timeCreated;
 
-    public AppComment(int id, String author, String content ) {
+    public AppComment(int id, String author, String content, LocalDateTime timeCreated) {
         this.id = id;
         this.author = author;
-        this.content = content; 
+        this.content = content;
+        this.timeCreated = timeCreated;
     }
 
     public int getId() {
@@ -37,6 +39,12 @@ public class AppComment {
     public void setId(int id) {
         this.id = id;
     }
+    public LocalDateTime getTimeCreated() {
+        return timeCreated;
+    }
+    public void setTimeCreated(LocalDateTime timeCreated) {
+        this.timeCreated = timeCreated;
+    }
  
     
 
@@ -46,7 +54,8 @@ public class AppComment {
         return "Comment{" +
                 "id=" + id +
                 ", author='" + author + '\'' +
-                ", content='" + content + '\'' + 
+                ", content='" + content + '\'' +
+                ", timeCreated=" + timeCreated +
                 '}';
     }
     
