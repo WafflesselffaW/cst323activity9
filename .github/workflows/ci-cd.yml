@@ -55,8 +55,8 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/wafflesselffaw/cst323activity9:latest
+            ghcr.io/wafflesselffaw/cst323activity9:${{ github.sha }}
 
       - name: Deploy to Render
         if: github.event_name == 'push' && env.RENDER_DEPLOY_HOOK_URL != ''
