@@ -6,7 +6,7 @@
     <title>Comments Application</title>
     <link href="style.css" rel="stylesheet"  >
 <div class="container">
-  <h1>Welcome to the comments application! updated after redeploy hook engaged</h1>
+  <h1>Welcome to the comments application!</h1>
   <!-- table of comments-->
    <table class="table">
     <thead>
@@ -16,13 +16,9 @@
       </tr>
     </thead>
     <tbody>
-      <tr th:each="ID : ${ids}">  
-        <td th:text="${id}">Sample ID</td>  
-      </tr>
-      <tr th:each="Author : ${authors}">  
-        <td th:text="${author}">Sample Author</td>  
-      </tr>
-      <tr th:each="comment : ${comments}">  
+      <tr th:each="comment : ${comments}"> 
+        <td th:text="${comment.id}">Sample ID</td>   
+        <td th:text="${comment.author}">Sample Author</td>  
         <td th:text="${comment.content}">Sample comment content</td>  
       </tr>
     </tbody>
