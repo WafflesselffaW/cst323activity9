@@ -16,8 +16,12 @@ public class MainController {
 
     // Show the page with the list of comments
     @GetMapping("/")
-    public String index(Model model) {
-        model.addAttribute("comments", commentsDAO.getComments());
+    public String index(Model model, @RequestParam(required = false) String author) {
+        if (author != null && !author.isEmpty()) {
+            model.addAttribute("comments", commentsDAO.searchForComments(author));
+        } else {
+            model.addAttribute("comments", commentsDAO.getComments());
+        }
         return "index";  // resolves to src/main/resources/templates/index.html
     }
 

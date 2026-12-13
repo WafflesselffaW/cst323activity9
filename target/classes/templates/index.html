@@ -33,12 +33,18 @@
 <div class="container">
   <h1>Welcome to the comments application!</h1>
   <!-- table of comments-->
+   <form method="get" action="/">    
+      <label for="author">Filter by author:</label>    
+      <input type="text" id="author" name="author">    
+      <button type="submit">Filter</button>
+    </form>
    <table class="table">
     <thead>
       <tr> 
         <th scope="col">ID</th>
         <th scope="col">Author</th>
-        <th scope="col">Content</th> 
+        <th scope="col">Content</th>       
+        <th scope="col">Time Created</th>
       </tr>
     </thead>
     <tbody>
